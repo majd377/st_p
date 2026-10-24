@@ -1074,9 +1074,12 @@ function renderAssignments() {
     container.insertAdjacentHTML("beforeend", '<p style="color:var(--text-light); text-align:center;">لا يوجد واجبات مسجلة لهذه الشعبة حالياً.</p>');
     return;
   }
-  tasks.forEach((task, index) => {
+  const allTasks = appData.assignments[selectedSection] || [];
+  tasks.forEach((task) => {
+    const index = allTasks.indexOf(task);
     const div = document.createElement("div");
     div.className = `task-item ${task.done ? "completed" : ""}`;
+    div.dataset.idx = index;
     const dateLabel = task.date ? new Date(task.date).toLocaleDateString("ar-EG") : "";
     const subjectHtml = task.subject ? `<div class="task-subject">${esc(task.subject)}</div>` : "";
     let attachmentHtml = "";

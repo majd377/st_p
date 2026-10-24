@@ -9,19 +9,23 @@
    3) طلبات Firebase/Google لا تُخزَّن أبداً.
    ===================================================================== */
 
-const CACHE_NAME = 'app-shell-v9';
-const ASSET_CACHE = 'assets-v9';
+const CACHE_NAME = 'app-shell-v10';
+const ASSET_CACHE = 'assets-v10';
 
 const PRECACHE = [
   './',
   './index.html',
-  './assets/css/style.css?v=20261017-9',
-  './assets/css/v4-overrides.css?v=20261017-9',
-  './assets/css/v8-design.css?v=20261017-9',
-  './assets/js/v8-fx.js?v=20261017-9',
-  './assets/js/boot.js?v=20261017-9',
-  './assets/js/firebase-config.js?v=20261017-9',
-  './assets/js/app.js?v=20261017-9',
+  './assets/css/style.css?v=20261021-17',
+  './assets/css/v4-overrides.css?v=20261021-17',
+  './assets/css/v8-design.css?v=20261021-17',
+  './assets/css/v10-design.css?v=20261021-17',
+  './assets/css/v12-calm.css?v=20261021-17',
+  './assets/css/v14-game.css?v=20261021-17',
+  './assets/js/v10-plus.js?v=20261021-17',
+  './assets/js/v8-fx.js?v=20261021-17',
+  './assets/js/boot.js?v=20261021-17',
+  './assets/js/firebase-config.js?v=20261021-17',
+  './assets/js/app.js?v=20261021-17',
   './logo.png'
 ];
 

@@ -1,5 +1,5 @@
 (function() {
-  var BUILD = "20261017-9";
+  var BUILD = "20261021-17";
   try {
     document.addEventListener("securitypolicyviolation", function(e) {
       try {
@@ -16,7 +16,7 @@
     var jobs = [];
     if (window.caches && caches.keys) jobs.push(caches.keys().then(function(ks) {
       return Promise.all(ks.filter(function(k) {
-        return !/-v9$/.test(k);
+        return !/-v10$/.test(k);
       }).map(function(k) {
         return caches.delete(k);
       }));
