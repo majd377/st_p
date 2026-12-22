@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff6e9">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+<title>انتقلت المنارة الطلابية</title>
+<link rel="canonical" href="https://almanara-al-tolabya.vercel.app/">
+<link rel="icon" href="https://almanara-al-tolabya.vercel.app/icon-rounded-64.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:#fff6e9;color:#30231e;font-family:Tahoma,Arial,sans-serif;padding:clamp(16px,5vw,64px);isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:repeating-linear-gradient(0deg,transparent 0 35px,#ae704222 35px 36px),linear-gradient(90deg,transparent 92%,#b84a2830 92% 92.15%,transparent 92.15%)}
+main{max-width:660px;width:100%;background:#fffaf1;text-align:center;border:2px solid;padding:clamp(22px,5vw,52px) clamp(14px,5vw,64px);box-shadow:-6px 7px #30231e;position:relative}
+main:before{content:"";position:absolute;top:-13px;left:calc(50% - 54px);width:108px;height:28px;background:#dfb482ba;transform:rotate(-4deg)}
+img{display:block;width:clamp(84px,17vh,144px);height:auto;margin:auto;object-fit:contain}
+h1{font-size:clamp(1.68rem,4vw,2.65rem);line-height:1.45;margin:14px 0 8px;letter-spacing:-.05em}
+p{font:normal clamp(16px,2vw,19px)/1.9 Tahoma,Arial,sans-serif;margin:0 auto 12px;max-width:36ch}
+a{color:inherit}
+.url{font:600 clamp(12px,3.4vw,16px)/1.5 monospace;overflow-wrap:anywhere;text-decoration-color:#c44425;text-underline-offset:5px}
+.go{display:flex;align-items:center;justify-content:center;gap:17px;margin:28px auto 8px;padding:13px 16px;width:fit-content;background:#b93819;color:white;font-size:18px;text-decoration:none;border:2px solid #30231e;box-shadow:-3px 3px #30231e;font-weight:700}
+.go:hover,.go:focus-visible{background:#852b15}
+.go:active{transform:translate(-2px,2px);box-shadow:none}
+small{display:block;margin:24px auto 0;border-top:1px dashed #997963;padding-top:14px;font:14px/1.75 Tahoma,Arial,sans-serif;color:#664634}
+</style>
+</head>
+<body>
+<main>
+<img src="https://almanara-al-tolabya.vercel.app/icon-rounded-192.png" width="144" height="144" alt="">
+<h1>انتقلت المنارة الطلابية</h1>
+<p>حدّثنا الموقع ونقلناه إلى عنوان جديد. ستجد واجباتك وجدول الحصص وجميع المواد على الرابط التالي.</p>
+<a class="url" dir="ltr" href="https://almanara-al-tolabya.vercel.app/?from=legacy">almanara-al-tolabya.vercel.app</a>
+<a class="go" href="https://almanara-al-tolabya.vercel.app/?from=legacy">فتح الموقع الجديد <span aria-hidden="true">←</span></a>
+<small>إذا كانت المنارة مثبّتة على جهازك، افتح الرابط الجديد لتثبيت النسخة المحدّثة.</small>
+</main>
+<script>
+if(navigator.standalone||matchMedia('(display-mode: standalone)').matches){
+ for(const a of document.links)a.href=a.href.replace('from=legacy','from=legacy-app')
+}
+if('serviceWorker' in navigator){
+ const root=location.hostname==='majd377.github.io'?'/st_p/':'/';
+ if(location.pathname.startsWith(root))navigator.serviceWorker.register(root+'sw.js?v=move-1',{scope:root,updateViaCache:'none'}).catch(()=>{})
+}
+</script>
+</body>
+</html>
